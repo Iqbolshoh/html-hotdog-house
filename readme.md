@@ -61,7 +61,7 @@ Mobile First Approach
 ## 📂 Project Structure
 
 <pre>
-hotdog-website/
+html-hotdog-house/
 │
 ├── images/
 │   ├── preview.png
