@@ -19,6 +19,7 @@ It is built with plain **HTML, CSS and a little JavaScript**: no framework, no b
 - [🚀 Getting Started](#-getting-started)
 - [🗂 Structure](#-structure)
 - [🛠 Tech Stack](#-tech-stack)
+- [📷 Photo Credits](#-photo-credits)
 - [🤝 Contributing](#-contributing)
 - [📄 License](#-license)
 - [📬 Connect with Me](#-connect-with-me)
@@ -26,14 +27,15 @@ It is built with plain **HTML, CSS and a little JavaScript**: no framework, no b
 ## ✨ Features
 
 - 🧭 **Sticky top bar** with the logo and links to the Menu, About and Contact sections.
-- 🔥 **Full-screen hero** with a big food photo, a slogan and an order button.
-- 🍔 **Menu cards** for three hot dogs with photo, name and price: Classic (15 000 söm), Cheese (20 000 söm) and Spicy (18 000 söm). Cards grow a little on hover.
+- 🔥 **Full-screen hero** with a big hot dog photo, a slogan and an order button.
+- 🍔 **Menu cards** for three hot dogs with photo, name and price: Classic (15 000 söm), Cheese (20 000 söm) and Spicy (18 000 söm). Every **Buyurtma** button confirms the order, and cards grow a little on hover.
 - 👨‍🍳 **About block** with a short story and three yellow stat tiles (10k+ orders, 4.9 rating, 24/7 service).
-- 📞 **Contact form** (name, phone, message) with the browser's required-field check, next to the address, phone and opening hours.
+- 📞 **Contact form** (name, phone, message) with the browser's required-field check, next to the address, phone and opening hours. After sending, a pop-up confirms it and the form is cleared.
 - 🔗 **Footer** with the brand text, quick links, contacts and social links.
-- 📄 **Extra pages:** `menu.html` (a simple price list) and `contact.html` (a standalone form).
-- 📱 **Responsive layout** built on Flexbox with wrapping cards, so it stacks into one column on phones.
-- 🪶 **Lightweight:** one stylesheet and a tiny script; the photos load from Unsplash.
+- 📄 **Extra pages:** `menu.html` (a simple price list) and `contact.html` (a standalone form), styled like the home page.
+- 📱 **Responsive layout** built on Flexbox with wrapping cards; on phones the header stacks and everything falls into one column.
+- 🧷 **Anchor jumps land right:** section titles stay visible below the sticky header.
+- 🪶 **Lightweight:** one stylesheet, a tiny script and four local WebP photos (about 220 KB in total).
 
 ## 📸 Screenshots
 
@@ -57,9 +59,9 @@ It is built with plain **HTML, CSS and a little JavaScript**: no framework, no b
 
 ### 🖱️ Interactions
 
-| Card on hover | Empty form sent | Filled form |
+| Card on hover | Empty form sent | After sending |
 | :---: | :---: | :---: |
-| ![Menu card on hover](./screenshots/menu-card-hover.webp) | ![Required-field check](./screenshots/contact-validation.webp) | ![Filled contact form](./screenshots/contact-filled.webp) |
+| ![Menu card on hover](./screenshots/menu-card-hover.webp) | ![Required-field check](./screenshots/contact-validation.webp) | ![Form cleared after sending](./screenshots/contact-sent.webp) |
 
 ### 📄 Extra pages
 
@@ -69,16 +71,16 @@ It is built with plain **HTML, CSS and a little JavaScript**: no framework, no b
 
 ### 📱 Mobile (390 px)
 
-| Home (top) | Home (middle) | Home (bottom) | `menu.html` | `contact.html` |
-| :---: | :---: | :---: | :---: | :---: |
-| <img src="./screenshots/mobile-home-1.webp" alt="Mobile home, top" width="160"> | <img src="./screenshots/mobile-home-2.webp" alt="Mobile home, middle" width="160"> | <img src="./screenshots/mobile-home-3.webp" alt="Mobile home, bottom" width="160"> | <img src="./screenshots/mobile-menu-page.webp" alt="Mobile menu page" width="160"> | <img src="./screenshots/mobile-contact-page.webp" alt="Mobile contact page" width="160"> |
+| Home (top) | Home (bottom) | `menu.html` | `contact.html` |
+| :---: | :---: | :---: | :---: |
+| <img src="./screenshots/mobile-home-1.webp" alt="Mobile home, top" width="180"> | <img src="./screenshots/mobile-home-2.webp" alt="Mobile home, bottom" width="180"> | <img src="./screenshots/mobile-menu-page.webp" alt="Mobile menu page" width="180"> | <img src="./screenshots/mobile-contact-page.webp" alt="Mobile contact page" width="180"> |
 
 ## 🧭 How to Use
 
 1. 🏠 Open `index.html`: the hero and the menu come first.
 2. 🍔 Use the top links to jump to **Menu**, **Biz haqimizda** (About) or **Aloqa** (Contact).
-3. 🚀 Press **Buyurtma beriş** in the hero: a pop-up confirms the order (a demo, nothing is sent).
-4. 📞 Fill in the contact form and press **Yuboriş**: empty fields are flagged, a filled form shows a "message sent" pop-up.
+3. 🚀 Press **Buyurtma beriş** in the hero, or **Buyurtma** on any menu card: a pop-up confirms the order (a demo, nothing is sent).
+4. 📞 Fill in the contact form and press **Yuboriş**: empty fields are flagged, a filled form shows a "message sent" pop-up and is cleared.
 
 > 📝 This is a front-end demo. Orders and messages are not stored or sent anywhere.
 
@@ -109,7 +111,7 @@ html-hotdog-house/
 ├── contact.html   # A standalone contact form page
 ├── style.css      # All styles (dark theme, yellow accents, Flexbox layout)
 ├── script.js      # Order and contact-form pop-ups
-├── images/        # Image folder
+├── images/        # Hero and menu photos (WebP)
 ├── screenshots/   # Pictures used in this README
 ├── LICENSE
 └── README.md
@@ -120,6 +122,14 @@ html-hotdog-house/
 - 🧱 **HTML5:** semantic sections and a native form with `required` fields.
 - 🎨 **CSS3:** Flexbox, gradients, hover transforms and a sticky header.
 - ⚙️ **Vanilla JavaScript:** two small functions for the pop-ups.
+
+## 📷 Photo Credits
+
+All photos are free to use under **CC0**, resized and cropped for this site:
+
+- `hero.webp`, `classic-hotdog.webp`: [WordPress Photo Directory #145395](https://wordpress.org/photos/?post_type=photo&p=145395)
+- `spicy-hotdog.webp`: [WordPress Photo Directory #206314](https://wordpress.org/photos/?post_type=photo&p=206314)
+- `cheese-hotdog.webp`: [Hot Dog Chinaleño, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hot_Dog_Chinale%C3%B1o.jpg)
 
 ## 🤝 Contributing
 

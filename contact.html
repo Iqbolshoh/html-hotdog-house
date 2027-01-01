@@ -8,7 +8,7 @@
 </head>
 <body>
 
-<header>
+<header class="nav">
   <h1>📞 Biz bilan boğlaning</h1>
   <nav>
     <a href="index.html">Boş sahifa</a>
@@ -18,7 +18,7 @@
 </header>
 
 <section class="contact">
-  <form onsubmit="return sendOrder()">
+  <form onsubmit="return send(this)">
     <input type="text" placeholder="Ismingiz" required />
     <input type="tel" placeholder="Telefon raqam" required />
     <textarea placeholder="Buyurtma yozing..." required></textarea>
@@ -26,7 +26,7 @@
   </form>
 </section>
 
-<footer>
+<footer class="footer-bottom">
   <p>© 2026 HotDog House Contact</p>
 </footer>
 
