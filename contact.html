@@ -19,9 +19,9 @@
 
 <section class="contact">
   <form onsubmit="return send(this)">
-    <input type="text" placeholder="Ismingiz" required />
-    <input type="tel" placeholder="Telefon raqam" required />
-    <textarea placeholder="Buyurtma yozing..." required></textarea>
+    <input type="text" name="name" placeholder="Ismingiz" aria-label="Ismingiz" autocomplete="name" required />
+    <input type="tel" name="phone" placeholder="Telefon raqam" aria-label="Telefon raqam" autocomplete="tel" required />
+    <textarea name="message" placeholder="Buyurtma yozing..." aria-label="Xabar" required></textarea>
     <button type="submit">Yuboriş</button>
   </form>
 </section>

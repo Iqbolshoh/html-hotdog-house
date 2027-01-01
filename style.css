@@ -49,6 +49,13 @@ section[id] {
   border-radius: 15px;
 }
 
+/* Form controls use the page font instead of the browser default (monospace in textareas) */
+button,
+input,
+textarea {
+  font-family: inherit;
+}
+
 button {
   background: #fbbf24;
   border: none;
@@ -161,6 +168,7 @@ button {
 
 .contact input,
 .contact textarea {
+  font-size: 0.95rem;
   margin: 10px 0;
   padding: 10px;
   border-radius: 8px;
