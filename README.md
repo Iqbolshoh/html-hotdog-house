@@ -32,7 +32,7 @@ It is built with plain **HTML, CSS and a little JavaScript**: no framework, no b
 - 👨‍🍳 **About block** with a short story and three yellow stat tiles (10k+ orders, 4.9 rating, 24/7 service).
 - 📞 **Contact form** (name, phone, message) with the browser's required-field check, next to the address, phone and opening hours. After sending, a pop-up confirms it and the form is cleared.
 - 🔗 **Footer** with the brand text, quick links, contacts and social links.
-- 📄 **Extra pages:** `menu.html` (a simple price list) and `contact.html` (a standalone form), styled like the home page.
+- 📄 **Extra pages:** `menu.html` (the same three hot dogs with photos, prices and order buttons) and `contact.html` (a standalone form), styled like the home page.
 - 📱 **Responsive layout** built on Flexbox with wrapping cards; on phones the header stacks and everything falls into one column.
 - 🧷 **Anchor jumps land right:** section titles stay visible below the sticky header.
 - 🪶 **Lightweight:** one stylesheet, a tiny script and four local WebP photos (about 220 KB in total).
@@ -52,16 +52,15 @@ It is built with plain **HTML, CSS and a little JavaScript**: no framework, no b
 <details>
 <summary>📜 Whole home page</summary>
 
-![Home page, top](./screenshots/home-full-1.webp)
-![Home page, bottom](./screenshots/home-full-2.webp)
+![Whole home page](./screenshots/home-full.webp)
 
 </details>
 
 ### 🖱️ Interactions
 
-| Card on hover | Empty form sent | After sending |
-| :---: | :---: | :---: |
-| ![Menu card on hover](./screenshots/menu-card-hover.webp) | ![Required-field check](./screenshots/contact-validation.webp) | ![Form cleared after sending](./screenshots/contact-sent.webp) |
+| Card on hover | Filled contact form |
+| :---: | :---: |
+| ![Menu card on hover](./screenshots/menu-card-hover.webp) | ![Filled contact form](./screenshots/contact-filled.webp) |
 
 ### 📄 Extra pages
 
@@ -71,15 +70,15 @@ It is built with plain **HTML, CSS and a little JavaScript**: no framework, no b
 
 ### 📱 Mobile (390 px)
 
-| Home (top) | Home (bottom) | `menu.html` | `contact.html` |
+| Home (top) | Home (About) | `menu.html` | `contact.html` |
 | :---: | :---: | :---: | :---: |
-| <img src="./screenshots/mobile-home-1.webp" alt="Mobile home, top" width="180"> | <img src="./screenshots/mobile-home-2.webp" alt="Mobile home, bottom" width="180"> | <img src="./screenshots/mobile-menu-page.webp" alt="Mobile menu page" width="180"> | <img src="./screenshots/mobile-contact-page.webp" alt="Mobile contact page" width="180"> |
+| <img src="./screenshots/mobile-home-1.webp" alt="Mobile home, top" width="180"> | <img src="./screenshots/mobile-home-2.webp" alt="Mobile home, About block" width="180"> | <img src="./screenshots/mobile-menu-page.webp" alt="Mobile menu page" width="180"> | <img src="./screenshots/mobile-contact-page.webp" alt="Mobile contact page" width="180"> |
 
 ## 🧭 How to Use
 
 1. 🏠 Open `index.html`: the hero and the menu come first.
 2. 🍔 Use the top links to jump to **Menu**, **Biz haqimizda** (About) or **Aloqa** (Contact).
-3. 🚀 Press **Buyurtma beriş** in the hero, or **Buyurtma** on any menu card: a pop-up confirms the order (a demo, nothing is sent).
+3. 🚀 Press **Buyurtma beriş** in the hero, or **Buyurtma** on any menu card (home page or `menu.html`): a pop-up confirms the order (a demo, nothing is sent).
 4. 📞 Fill in the contact form and press **Yuboriş**: empty fields are flagged, a filled form shows a "message sent" pop-up and is cleared.
 
 > 📝 This is a front-end demo. Orders and messages are not stored or sent anywhere.
@@ -107,7 +106,7 @@ python3 -m http.server 8000
 ```
 html-hotdog-house/
 ├── index.html     # The landing page: hero, menu, about, contact, footer
-├── menu.html      # A simple price list page
+├── menu.html      # Menu page: photos, prices, order buttons
 ├── contact.html   # A standalone contact form page
 ├── style.css      # All styles (dark theme, yellow accents, Flexbox layout)
 ├── script.js      # Order and contact-form pop-ups
