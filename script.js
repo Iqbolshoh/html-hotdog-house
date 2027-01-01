@@ -1,5 +1,5 @@
 function order() {
-  alert("🔥 Buyurtma qabul qilindi! Tez orada tayyor bo‘ladi 🌭");
+  alert("🔥 Buyurtma qabul qilindi! Tez orada tayyor böladi 🌭");
 }
 
 function send() {

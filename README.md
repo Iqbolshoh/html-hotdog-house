@@ -1,6 +1,6 @@
 # 🌭 HotDog House: Fast-Food Landing Page
 
-A bright, one-page website for a hot dog café called **HotDog House**. 🍔 It has a photo hero, a menu with prices in so'm, an "About us" block with stats, a contact form and a footer. The interface text is in **Uzbek**.
+A bright, one-page website for a hot dog café called **HotDog House**. 🍔 It has a photo hero, a menu with prices in söm, an "About us" block with stats, a contact form and a footer. The interface text is in **Uzbek**.
 
 It is built with plain **HTML, CSS and a little JavaScript**: no framework, no build step, no backend. ⚡
 
@@ -27,7 +27,7 @@ It is built with plain **HTML, CSS and a little JavaScript**: no framework, no b
 
 - 🧭 **Sticky top bar** with the logo and links to the Menu, About and Contact sections.
 - 🔥 **Full-screen hero** with a big food photo, a slogan and an order button.
-- 🍔 **Menu cards** for three hot dogs with photo, name and price: Classic (15 000 so'm), Cheese (20 000 so'm) and Spicy (18 000 so'm). Cards grow a little on hover.
+- 🍔 **Menu cards** for three hot dogs with photo, name and price: Classic (15 000 söm), Cheese (20 000 söm) and Spicy (18 000 söm). Cards grow a little on hover.
 - 👨‍🍳 **About block** with a short story and three yellow stat tiles (10k+ orders, 4.9 rating, 24/7 service).
 - 📞 **Contact form** (name, phone, message) with the browser's required-field check, next to the address, phone and opening hours.
 - 🔗 **Footer** with the brand text, quick links, contacts and social links.
@@ -77,8 +77,8 @@ It is built with plain **HTML, CSS and a little JavaScript**: no framework, no b
 
 1. 🏠 Open `index.html`: the hero and the menu come first.
 2. 🍔 Use the top links to jump to **Menu**, **Biz haqimizda** (About) or **Aloqa** (Contact).
-3. 🚀 Press **Buyurtma berish** in the hero: a pop-up confirms the order (a demo, nothing is sent).
-4. 📞 Fill in the contact form and press **Yuborish**: empty fields are flagged, a filled form shows a "message sent" pop-up.
+3. 🚀 Press **Buyurtma beriş** in the hero: a pop-up confirms the order (a demo, nothing is sent).
+4. 📞 Fill in the contact form and press **Yuboriş**: empty fields are flagged, a filled form shows a "message sent" pop-up.
 
 > 📝 This is a front-end demo. Orders and messages are not stored or sent anywhere.
 
@@ -125,7 +125,7 @@ html-hotdog-house/
 
 Contributions are welcome! 💡 A few ideas:
 
-- 🛒 a small cart that adds menu items and shows a total in so'm;
+- 🛒 a small cart that adds menu items and shows a total in söm;
 - 📲 sending the contact form to a Telegram bot;
 - 🌐 a Russian and English language switch.
 
