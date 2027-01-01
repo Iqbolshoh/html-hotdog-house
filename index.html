@@ -23,7 +23,7 @@
   <div class="hero-text">
     <h2>🔥 Eng mazali hotdoglar faqat bizda!</h2>
     <p>Issiq, şirali, cheese bilan töldirilgan haqiqiy fast food lazzati</p>
-    <button onclick="order()">🚀 Buyurtma beriş</button>
+    <button type="button" onclick="order()">🚀 Buyurtma beriş</button>
   </div>
 </section>
 
@@ -34,24 +34,24 @@
   <div class="cards">
 
     <div class="card">
-      <img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086" />
+      <img src="images/classic-hotdog.webp" alt="Classik Hotdog" width="600" height="450" loading="lazy" />
       <h3>Classik Hotdog</h3>
       <p>15 000 söm</p>
-      <button>Buyurtma</button>
+      <button type="button" onclick="order()">Buyurtma</button>
     </div>
 
     <div class="card">
-      <img src="https://images.unsplash.com/photo-1613145997970-db84a7975fbb" />
+      <img src="images/cheese-hotdog.webp" alt="Cheese Hotdog" width="600" height="450" loading="lazy" />
       <h3>Cheese Hotdog</h3>
       <p>20 000 söm</p>
-      <button>Buyurtma</button>
+      <button type="button" onclick="order()">Buyurtma</button>
     </div>
 
     <div class="card">
-      <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092" />
+      <img src="images/spicy-hotdog.webp" alt="Spicy Hotdog" width="600" height="450" loading="lazy" />
       <h3>Spicy Hotdog</h3>
       <p>18 000 söm</p>
-      <button>Buyurtma</button>
+      <button type="button" onclick="order()">Buyurtma</button>
     </div>
 
   </div>
@@ -100,7 +100,7 @@
 
   <div class="contact-box">
 
-    <form onsubmit="return send()">
+    <form onsubmit="return send(this)">
       <input type="text" placeholder="Ismingiz" required />
       <input type="tel" placeholder="Telefon raqam" required />
       <textarea placeholder="Buyurtma yoki savol..." required></textarea>

@@ -13,6 +13,19 @@ body {
   background: #111827;
   position: sticky;
   top: 0;
+  z-index: 10;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.nav h1 {
+  margin: 0;
+}
+
+/* Keep section headings visible below the sticky header after an anchor jump */
+section[id] {
+  scroll-margin-top: 90px;
 }
 
 .nav a {
@@ -24,7 +37,7 @@ body {
 /* HERO */
 .hero {
   height: 90vh;
-  background: url("https://images.unsplash.com/photo-1606755962773-d324e0a13086") center/cover;
+  background: url("images/hero.webp") center/cover;
   display: flex;
   align-items: center;
   padding-left: 60px;
@@ -71,7 +84,11 @@ button {
 }
 
 .card img {
+  display: block;
   width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
   border-radius: 10px;
 }
 
@@ -150,6 +167,11 @@ button {
   border: none;
 }
 
+/* Standalone form on contact.html */
+.contact > form {
+  margin: 0 auto;
+}
+
 .contact-info {
   background: #111827;
   padding: 20px;
@@ -210,4 +232,45 @@ button {
   text-align: center;
   margin-top: 20px;
   color: #9ca3af;
+}
+
+/* PHONES */
+@media (max-width: 600px) {
+  .nav {
+    flex-direction: column;
+    padding: 15px 20px;
+  }
+
+  .nav h1 {
+    font-size: 1.5rem;
+  }
+
+  .nav a {
+    margin: 0 8px;
+  }
+
+  section[id] {
+    scroll-margin-top: 110px;
+  }
+
+  .hero {
+    height: 75vh;
+    padding: 0 20px;
+  }
+
+  .hero-text {
+    padding: 20px;
+  }
+
+  .menu {
+    padding: 40px 20px;
+  }
+
+  .about-text,
+  .contact form,
+  .contact-info {
+    width: 100%;
+    max-width: 320px;
+    box-sizing: border-box;
+  }
 }
